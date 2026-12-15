@@ -1,0 +1,113 @@
+{
+  "dataset": {
+    "train_rows": 6210,
+    "val_rows": 1287,
+    "test_rows": 1415,
+    "train_units": 28,
+    "val_units": 6,
+    "test_units": 6,
+    "n_features": 66
+  },
+  "models": {
+    "baseline_ridge_logreg": {
+      "rmse": 15.007052887963505,
+      "mae": 11.249973429797993,
+      "nasa_score_sum": 4927.829630403777,
+      "nasa_score_mean": 3.4825651098259907,
+      "pr_auc": 0.9422968460758151,
+      "roc_auc": 0.9892210644198886
+    },
+    "HistGradientBoosting": {
+      "rmse": 14.477142235337654,
+      "mae": 9.82183932987234,
+      "nasa_score_sum": 4852.44916340297,
+      "nasa_score_mean": 3.429292694984431,
+      "pr_auc": 0.9533938973605118,
+      "roc_auc": 0.9905378093913226
+    }
+  },
+  "cost_optimization": {
+    "false_negative_cost": 50000.0,
+    "false_positive_cost": 1000.0,
+    "val_optimal_threshold": 0.01,
+    "val_cost_savings": 843000.0,
+    "test_optimal_cost": 425000.0,
+    "test_naive_cost": 603000.0,
+    "test_cost_savings": 178000.0,
+    "test_savings_pct": 29.52,
+    "test_optimal_confusion": {
+      "threshold": 0.01,
+      "total_cost": 425000.0,
+      "expected_cost_per_cycle": 300.35335689045934,
+      "tp": 180,
+      "fp": 125,
+      "fn": 6,
+      "tn": 1104
+    },
+    "test_naive_confusion": {
+      "threshold": 0.5,
+      "total_cost": 603000.0,
+      "expected_cost_per_cycle": 426.14840989399295,
+      "tp": 175,
+      "fp": 53,
+      "fn": 11,
+      "tn": 1176
+    },
+    "val_tradeoff_table": [
+      {
+        "threshold": 0.05,
+        "total_cost": 913000.0,
+        "expected_cost_per_cycle": 709.4017094017094,
+        "tp": 169,
+        "fp": 63,
+        "fn": 17,
+        "tn": 1038
+      },
+      {
+        "threshold": 0.1,
+        "total_cost": 1045000.0,
+        "expected_cost_per_cycle": 811.965811965812,
+        "tp": 166,
+        "fp": 45,
+        "fn": 20,
+        "tn": 1056
+      },
+      {
+        "threshold": 0.2,
+        "total_cost": 1238000.0,
+        "expected_cost_per_cycle": 961.9269619269619,
+        "tp": 162,
+        "fp": 38,
+        "fn": 24,
+        "tn": 1063
+      },
+      {
+        "threshold": 0.3,
+        "total_cost": 1335000.0,
+        "expected_cost_per_cycle": 1037.2960372960372,
+        "tp": 160,
+        "fp": 35,
+        "fn": 26,
+        "tn": 1066
+      },
+      {
+        "threshold": 0.5,
+        "total_cost": 1377000.0,
+        "expected_cost_per_cycle": 1069.93006993007,
+        "tp": 159,
+        "fp": 27,
+        "fn": 27,
+        "tn": 1074
+      },
+      {
+        "threshold": 0.7,
+        "total_cost": 1569000.0,
+        "expected_cost_per_cycle": 1219.1142191142192,
+        "tp": 155,
+        "fp": 19,
+        "fn": 31,
+        "tn": 1082
+      }
+    ]
+  }
+}
