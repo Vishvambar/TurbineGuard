@@ -12,3 +12,4 @@ Triggered when `sensor_15` (Bypass Ratio BPR) drifts upward, indicating core mas
 - Repair or replace damaged splitter lip seals and core cowl latches.
 - Restore fan tip clearance during next shop visit if abradable liner wear exceeds limit.
 - Perform full-power performance run to verify thrust-specific fuel consumption (TSFC) recovery.
+

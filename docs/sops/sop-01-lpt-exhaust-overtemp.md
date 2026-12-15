@@ -12,3 +12,4 @@ Applies when `sensor_4` (LPT outlet temperature T50) exceeds baseline by >15 deg
 - Perform immediate borescope inspection of LPT hot section before next dispatch.
 - Replace degraded T50 thermocouple harness if cross-check shows single-probe divergence >10 degR.
 - Schedule hot-section module swap if EGT margin is below 12 degR or blade tip oxidation is confirmed.
+

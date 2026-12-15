@@ -112,3 +112,4 @@ def classify_alarm_level(failure_prob: float, optimal_threshold: float) -> str:
     if failure_prob >= optimal_threshold * 0.6:
         return "WATCH"
     return "NORMAL"
+

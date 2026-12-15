@@ -12,3 +12,4 @@ Triggered when `sensor_8` (physical fan speed Nf) or `sensor_13` (corrected fan 
 - Perform dynamic fan trim balance using OEM vibration analyzer.
 - Clean and re-gap N1 speed sensor; replace probe if signal-to-noise ratio is below spec.
 - Inspect and blend minor leading-edge FOD nicks within structural limits, or replace damaged fan blades.
+

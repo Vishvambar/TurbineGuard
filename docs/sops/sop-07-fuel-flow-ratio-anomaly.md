@@ -12,3 +12,4 @@ Triggered when `sensor_12` (ratio of fuel flow to Ps30, phi) drops below nominal
 - Replace main fuel filter element and sample fuel tank for microbial or particulate contamination.
 - Remove and ultrasonically clean or replace coked combustor fuel nozzles.
 - Replace HMU if metering valve hysteresis exceeds 1.5% of commanded flow.
+

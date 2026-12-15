@@ -59,3 +59,4 @@ def test_fastapi_health_predict_and_drift_endpoints():
         drift_data = drift_resp.json()
         assert drift_data["overall_status"] == "DRIFT_ALERT"
         assert "sensor_4" in drift_data["alert_sensors"]
+

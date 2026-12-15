@@ -12,3 +12,4 @@ Triggered when `sensor_20` (HPT coolant bleed W31) or `sensor_21` (LPT coolant b
 - Clean or replace sticking TCA modulation valve and verify EEC command signal.
 - Perform immediate borescope inspection of HPT/LPT blade cooling holes for ash or debris blockage.
 - Do not dispatch engine if W31 or W32 drops >5% below baseline alongside T50 overtemperature.
+

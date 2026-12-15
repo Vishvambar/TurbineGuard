@@ -12,3 +12,4 @@ Triggered when `sensor_7` (HPC outlet total pressure P30) drops below baseline w
 - Execute an on-wing demineralized water compressor wash per OEM maintenance manual.
 - Clean or replace P30 transducer filter and re-zero pressure transmitter.
 - If P30 recovery after wash is <60%, schedule borescope inspection for HPC blade erosion or tip rub.
+

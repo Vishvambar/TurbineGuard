@@ -12,3 +12,4 @@ Triggered when `sensor_11` (static pressure at HPC outlet Ps30) rises abnormally
 - Exercise and test HPC handling bleed valves; replace sticking solenoid or actuator.
 - Clear Ps30 sense port and perform leak check on pneumatic lines to EEC.
 - Restrict high-altitude rapid throttle transients until surge margin verification pass is completed.
+

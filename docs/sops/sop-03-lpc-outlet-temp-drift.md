@@ -12,3 +12,4 @@ Triggered when `sensor_2` (LPC outlet temperature T24) drifts upward or shows el
 - Re-rig VIGV actuator linkage and recalibrate LVDT feedback sensor.
 - Flush and test VBV hydraulic/pneumatic servo valve for sticking.
 - Perform booster stage water rinse if foreign object or dust accumulation is observed.
+

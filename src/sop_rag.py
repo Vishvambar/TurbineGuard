@@ -216,3 +216,4 @@ class HybridSOPRetriever:
             "citations": citations,
             "recommendations": hits,
         }
+

@@ -12,3 +12,4 @@ Triggered when `sensor_9` (physical core speed Nc) or `sensor_14` (corrected cor
 - Recalibrate VSV feedback LVDT and verify full-stroke hydraulic actuation.
 - Perform FADEC fuel schedule trim check during ground high-power run.
 - Ground aircraft and schedule HPT module inspection if Nc exceeds redline margin.
+

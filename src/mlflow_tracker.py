@@ -45,3 +45,4 @@ class OptionalMLflowTracker:
     def log_artifact(self, path: str | Path) -> None:
         if self.enabled and Path(path).exists():
             self._mlflow.log_artifact(str(path))
+

@@ -69,3 +69,4 @@ def test_group_split_zero_unit_overlap():
     assert train_units.isdisjoint(test_units)
     assert val_units.isdisjoint(test_units)
     assert len(train_units | val_units | test_units) == 20
+

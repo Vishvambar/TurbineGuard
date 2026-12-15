@@ -12,3 +12,4 @@ Triggered when `sensor_17` (bleed enthalpy) rises unexpectedly, often paired wit
 - Torque or replace leaking bleed duct V-band clamps and cracked bellows.
 - Replace faulty PRSOV or precooler control valve if bleed temperature exceeds 450 degF.
 - Re-test ECS bleed manifold pressure stability at idle and climb power.
+

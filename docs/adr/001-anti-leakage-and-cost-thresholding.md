@@ -18,3 +18,4 @@ Turbofan engine telemetry (NASA C-MAPSS format) consists of sequential run-to-fa
 - Offline test metrics reflect true generalization to unseen engines.
 - On the 40-engine benchmark, freezing the validation-optimal threshold (`0.01`) reduces test-set expected maintenance cost from `$603,000` (naive `0.50`) to `$425,000` — a `$178,000` (`29.52%`) cost reduction, cutting missed failures from 11 to 6 at the cost of 72 additional inspections.
 - Trade-off: Very low thresholds increase inspection volume when class probabilities are uncalibrated; probability calibration (e.g., isotonic/Platt scaling) is a natural next step for larger fleets.
+
