@@ -57,7 +57,7 @@ def classify_sensor_drift(
     """Classify sensor drift into OK, WARNING, or DRIFT_ALERT."""
     if psi >= psi_alert or (ks_pvalue < ks_alpha and psi >= psi_warning):
         return "DRIFT_ALERT"
-    if psi >= psi_warning or ks_pvalue < 0.05:
+    if psi >= psi_warning or (ks_pvalue < ks_alpha and psi >= 0.05):
         return "WARNING"
     return "OK"
 
